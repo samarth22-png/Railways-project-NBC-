@@ -1,0 +1,23 @@
+# Bearing Inspection PDF Automation System Config
+
+# Folder paths (relative or absolute)
+paths:
+  output_dir: "output"
+  log_dir: "logs"
+  watch_dir: "C:\\Users\\Samarth\\Downloads\\std room reports\\std room reports"
+
+# Excel configuration
+excel:
+  filename: "bearing_inspection_data.xlsx"
+  sheet_name: "Inspections"
+
+# Database configuration
+database:
+  enabled: true
+  connection_string: "Driver={ODBC Driver 17 for SQL Server};Server=localhost\\SQLEXPRESS;Database=BearingDB;Trusted_Connection=yes;TrustServerCertificate=yes;"
+
+# OCR settings
+ocr:
+  tesseract_cmd: "C:\\Program Files\\Tesseract-OCR\\tesseract.exe" # Windows default path
+  lang: "eng"
+  dpi: 300
